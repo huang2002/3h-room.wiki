@@ -1,1 +1,6 @@
-Welcome to the 3h-room wiki!
+# API Reference
+
+- [common](common)
+- [errors](errors)
+- [Member](Member)
+- [Room](Room)
