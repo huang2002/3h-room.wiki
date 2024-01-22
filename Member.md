@@ -48,7 +48,7 @@ interface MemberOptions<IdentityType, ResponseType, SSEControllerType extends SS
  * Class of room members.
  * @event enter Emits right after the member enters a room.
  * The entered room will be provided as the only argument.
- * @event leave Emits right after the member leaves a room.
+ * @event leave Emits right before the member leaves a room.
  * The left room will be provided as the only argument.
  */
 class Member<IdentityType = unknown, ResponseType = any, SSEControllerType extends SSEController<BackendAdaptorWithResponses<ResponseType>> = SSEController<BackendAdaptorWithResponses<ResponseType>>> extends EventEmitter {
